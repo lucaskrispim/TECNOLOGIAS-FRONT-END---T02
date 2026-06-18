@@ -1,0 +1,19 @@
+{
+  "name": "at2",
+  "version": "1.0.0",
+  "description": "Tarefa 2 — Componente React (TypeScript + Bootstrap) para o TCC PluvIA",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "keywords": [],
+  "author": "Lucas Wilman da Silva Crispim",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^6.0.3"
+  }
+}
